@@ -1,0 +1,2300 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\master\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\master\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\master\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\master\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\master\\ichannelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\master\\ichannelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\master\\iwarehouseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\master\\iwarehouseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\master\\iwarehouserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\master\\iwarehouserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\dashboard\\idashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\dashboard\\idashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\dashboard\\idashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\dashboard\\idashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\inventory\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\inventory\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\dtos\\dashboard\\dashboardsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:dtos\\dashboard\\dashboardsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\dashboard\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\dashboard\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\inventory\\stockmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\inventory\\stockmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\productskucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\productskucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\inventory\\productskuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\inventory\\productskuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\inventories\\iproductskuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\inventories\\iproductskuservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\inventory\\productskurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\inventory\\productskurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\inventories\\iproductskurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\inventories\\iproductskurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\inventory\\productsku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\inventory\\productsku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\packaging\\packagingchannelreservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\packaging\\packagingchannelreservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\inventory\\inventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\inventory\\inventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\inventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\inventory\\packaginginventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\inventory\\packaginginventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\packaginginventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\packaginginventorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\products\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\products\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\users\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\users\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\users\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\users\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\master\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\master\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\master\\channelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\master\\channelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\master\\channelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\master\\channelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\master\\warehouserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\master\\warehouserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\master\\warehousecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\master\\warehousecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\orders\\ordercancellationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\orders\\ordercancellationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\orders\\ordercompletionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\orders\\ordercompletionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\orders\\orderdispatchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\orders\\orderdispatchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\orders\\orderprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\orders\\orderprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\orders\\orderreservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\orders\\orderreservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\orders\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\orders\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\orders\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\orders\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\returns\\returnrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\returns\\returnrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\packaging\\packagingchannelreservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\packaging\\packagingchannelreservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\inventories\\istockmovementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\inventories\\istockmovementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\inventory\\stockmovementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\inventory\\stockmovementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\auth\\iusercontextservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\auth\\iusercontextservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\usercontextservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\usercontextservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\orders\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\orders\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\orders\\iordercompletionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\orders\\iordercompletionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\orders\\iorderprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\orders\\iorderprocessingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\orders\\iordercancellationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\orders\\iordercancellationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\orders\\iorderdispatchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\orders\\iorderdispatchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\dtos\\orders\\orderitemreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:dtos\\orders\\orderitemreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\orders\\orderitemreservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\orders\\orderitemreservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\orders\\orderitemreservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\orders\\orderitemreservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\orders\\orderitemreservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\orders\\orderitemreservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\orders\\iorderitemreservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\orders\\iorderitemreservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\orders\\iorderitemreservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\orders\\iorderitemreservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\orders\\orderitemreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\orders\\orderitemreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\orders\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\orders\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\orders\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\orders\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\dtos\\orders\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:dtos\\orders\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\dtos\\orders\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:dtos\\orders\\orderitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\migrations\\20260909111258_addorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:migrations\\20260909111258_addorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\orders\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\orders\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\orders\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\orders\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\packaging\\packagingchannelreservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\packaging\\packagingchannelreservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\packaging\\ipackagingchannelreservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\packaging\\ipackagingchannelreservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\packaging\\ipackagingchannelreservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\packaging\\ipackagingchannelreservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\dtos\\packaging\\packagingchannelreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:dtos\\packaging\\packagingchannelreservationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\inventory\\packagingchannelreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\inventory\\packagingchannelreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\returncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\returncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\returns\\returnservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\returns\\returnservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\returns\\ireturnservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\returns\\ireturnservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\returns\\ireturnrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\returns\\ireturnrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\dtos\\returns\\returndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:dtos\\returns\\returndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\returns\\return.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\returns\\return.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\migrations\\20260908123219_addreturn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:migrations\\20260908123219_addreturn.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\returnreasoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\returnreasoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\returns\\returnreasonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\returns\\returnreasonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\returns\\ireturnreasonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\returns\\ireturnreasonservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\returns\\returnreasonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\returns\\returnreasonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\returns\\ireturnreasonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\returns\\ireturnreasonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\migrations\\20260908110517_addreturnreason.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:migrations\\20260908110517_addreturnreason.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\returns\\returnreason.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\returns\\returnreason.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\repositories\\dashboard\\dashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:repositories\\dashboard\\dashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\dtos\\dashboard\\lowstockdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:dtos\\dashboard\\lowstockdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\dtos\\dashboard\\inventorygriddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:dtos\\dashboard\\inventorygriddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\stockmovementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\stockmovementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\inventory\\stockmovementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\inventory\\stockmovementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\inventories\\ipackaginginventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\inventories\\ipackaginginventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\inventory\\packaginginventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\inventory\\packaginginventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\inventories\\iinventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\inventories\\iinventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\dtos\\inventory\\stockoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:dtos\\inventory\\stockoutdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\dtos\\inventory\\stockindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:dtos\\inventory\\stockindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\inventory\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\inventory\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\inventories\\iinventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\inventories\\iinventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\master\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\master\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\master\\channel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\master\\channel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\migrations\\20260907064047_updatepackaginginventorystructure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:migrations\\20260907064047_updatepackaginginventorystructure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\inventory\\packaginginventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\inventory\\packaginginventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\migrations\\20260907054131_addpackagingchannelreservations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:migrations\\20260907054131_addpackagingchannelreservations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\migrations\\20260904124255_updateinventoryandpackagingwarehouseuniqueconstraint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:migrations\\20260904124255_updateinventoryandpackagingwarehouseuniqueconstraint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\migrations\\20260903094846_addwarehouseandchannelsupport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:migrations\\20260903094846_addwarehouseandchannelsupport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\dtos\\auth\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:dtos\\auth\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\users\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\users\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\master\\channelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\master\\channelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\master\\warehouseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\master\\warehouseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\master\\ichannelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\master\\ichannelrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\controllers\\auth\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:controllers\\auth\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\master\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\master\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\users\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\users\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\users\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\users\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\users\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\users\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\auth\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\auth\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\dtos\\auth\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:dtos\\auth\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:dtos\\auth\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\configurations\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:configurations\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\inventorydispatch.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:inventorydispatch.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\obj\\InventoryDispatch.API.csproj.nuget.g.props||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\InventoryDispatch.API.csproj.nuget.g.props||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\users\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\users\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\users\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\users\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\users\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\users\\iroleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\models\\master\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:models\\master\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\products\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\products\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\products\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\products\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\inventories\\istockmovementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\inventories\\istockmovementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\inventories\\ipackaginginventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\inventories\\ipackaginginventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\interfaces\\products\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:interfaces\\products\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\services\\master\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:services\\master\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|c:\\users\\harsh\\source\\repos\\inventorydispatch.api\\migrations\\20260910080354_addorderitemreservations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{150E151F-3EB7-4B6F-821C-21C71949E44D}|InventoryDispatch.API.csproj|solutionrelative:migrations\\20260910080354_addorderitemreservations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 21,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ca8cc5c7-0231-406a-95cd-aa5ed6ac0190}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d98f7c4d-b652-422c-bcdf-3d0e2b2da2c1}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c93a910a-0fa6-4307-93a4-f2bd61ec7828}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-09T12:26:27.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-22T06:21:40.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Master\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Master\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Master\\ICategoryService.cs",
+              "RelativeToolTip": "Interfaces\\Master\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T07:47:39.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDashboardService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Dashboard\\IDashboardService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Dashboard\\IDashboardService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Dashboard\\IDashboardService.cs",
+              "RelativeToolTip": "Interfaces\\Dashboard\\IDashboardService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T11:13:36.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Master\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Master\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Master\\ICategoryRepository.cs",
+              "RelativeToolTip": "Interfaces\\Master\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T07:31:04.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IWarehouseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Master\\IWarehouseRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Master\\IWarehouseRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Master\\IWarehouseRepository.cs",
+              "RelativeToolTip": "Interfaces\\Master\\IWarehouseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T06:22:41.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IWarehouseService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Master\\IWarehouseService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Master\\IWarehouseService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Master\\IWarehouseService.cs",
+              "RelativeToolTip": "Interfaces\\Master\\IWarehouseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T06:23:54.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IChannelService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Master\\IChannelService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Master\\IChannelService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Master\\IChannelService.cs",
+              "RelativeToolTip": "Interfaces\\Master\\IChannelService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T06:26:22.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IDashboardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Dashboard\\IDashboardRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Dashboard\\IDashboardRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Dashboard\\IDashboardRepository.cs",
+              "RelativeToolTip": "Interfaces\\Dashboard\\IDashboardRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T11:44:09.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Inventory\\Inventory.cs",
+              "RelativeDocumentMoniker": "Models\\Inventory\\Inventory.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Inventory\\Inventory.cs",
+              "RelativeToolTip": "Models\\Inventory\\Inventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T06:28:06.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StockMovement.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Inventory\\StockMovement.cs",
+              "RelativeDocumentMoniker": "Models\\Inventory\\StockMovement.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Inventory\\StockMovement.cs",
+              "RelativeToolTip": "Models\\Inventory\\StockMovement.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAYwDcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T06:41:20.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductSkuController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\ProductSkuController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductSkuController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\ProductSkuController.cs",
+              "RelativeToolTip": "Controllers\\ProductSkuController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T13:16:31.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAABsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T12:39:52.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DashboardService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Dashboard\\DashboardService.cs",
+              "RelativeDocumentMoniker": "Services\\Dashboard\\DashboardService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Dashboard\\DashboardService.cs",
+              "RelativeToolTip": "Services\\Dashboard\\DashboardService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T11:15:15.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DashboardSummaryDto.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Dashboard\\DashboardSummaryDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Dashboard\\DashboardSummaryDto.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Dashboard\\DashboardSummaryDto.cs",
+              "RelativeToolTip": "DTOs\\Dashboard\\DashboardSummaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-25T11:02:49.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAADYBAAAAAAAAAAAQwFQBAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T12:37:07.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductSkuService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Inventory\\ProductSkuService.cs",
+              "RelativeDocumentMoniker": "Services\\Inventory\\ProductSkuService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Inventory\\ProductSkuService.cs",
+              "RelativeToolTip": "Services\\Inventory\\ProductSkuService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T13:10:34.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IProductSkuService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IProductSkuService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Inventories\\IProductSkuService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IProductSkuService.cs",
+              "RelativeToolTip": "Interfaces\\Inventories\\IProductSkuService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T13:06:14.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductSkuRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Inventory\\ProductSkuRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Inventory\\ProductSkuRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Inventory\\ProductSkuRepository.cs",
+              "RelativeToolTip": "Repositories\\Inventory\\ProductSkuRepository.cs",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAiwBwBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T13:01:08.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IProductSkuRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IProductSkuRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Inventories\\IProductSkuRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IProductSkuRepository.cs",
+              "RelativeToolTip": "Interfaces\\Inventories\\IProductSkuRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T12:53:48.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductSku.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Inventory\\ProductSku.cs",
+              "RelativeDocumentMoniker": "Models\\Inventory\\ProductSku.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Inventory\\ProductSku.cs",
+              "RelativeToolTip": "Models\\Inventory\\ProductSku.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T13:08:05.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PackagingChannelReservationService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Packaging\\PackagingChannelReservationService.cs",
+              "RelativeDocumentMoniker": "Services\\Packaging\\PackagingChannelReservationService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Packaging\\PackagingChannelReservationService.cs",
+              "RelativeToolTip": "Services\\Packaging\\PackagingChannelReservationService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowAgAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-07T06:04:05.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "InventoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Inventory\\InventoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Inventory\\InventoryRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Inventory\\InventoryRepository.cs",
+              "RelativeToolTip": "Repositories\\Inventory\\InventoryRepository.cs",
+              "ViewState": "AgIAAM4BAAAAAAAAAAAwwEkCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T10:10:06.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "InventoryController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\InventoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InventoryController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\InventoryController.cs",
+              "RelativeToolTip": "Controllers\\InventoryController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAmwIgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T10:21:32.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PackagingInventoryController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\PackagingInventoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PackagingInventoryController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\PackagingInventoryController.cs",
+              "RelativeToolTip": "Controllers\\PackagingInventoryController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAmwIQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T10:44:03.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PackagingInventoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Inventory\\PackagingInventoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Inventory\\PackagingInventoryRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Inventory\\PackagingInventoryRepository.cs",
+              "RelativeToolTip": "Repositories\\Inventory\\PackagingInventoryRepository.cs",
+              "ViewState": "AgIAAGEBAAAAAAAAAAAmwJkBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T10:31:35.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Products\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Products\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Products\\ProductRepository.cs",
+              "RelativeToolTip": "Repositories\\Products\\ProductRepository.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAmwLUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T09:57:35.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T10:59:10.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Users\\RoleRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Users\\RoleRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Users\\RoleRepository.cs",
+              "RelativeToolTip": "Repositories\\Users\\RoleRepository.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAqwHUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T10:51:43.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RoleController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "Controllers\\RoleController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAmwG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T10:53:59.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Users\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Users\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Users\\UserRepository.cs",
+              "RelativeToolTip": "Repositories\\Users\\UserRepository.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAqwB4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T11:51:43.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAiwJkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T11:57:10.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Master\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Master\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Master\\CategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\Master\\CategoryRepository.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAgwE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T07:31:31.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAA2wEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T08:06:59.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ChannelRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Master\\ChannelRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Master\\ChannelRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Master\\ChannelRepository.cs",
+              "RelativeToolTip": "Repositories\\Master\\ChannelRepository.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAcwGcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T06:28:43.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ChannelController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\Master\\ChannelController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Master\\ChannelController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\Master\\ChannelController.cs",
+              "RelativeToolTip": "Controllers\\Master\\ChannelController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAcwFcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T06:31:57.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "WarehouseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Master\\WarehouseRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Master\\WarehouseRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Master\\WarehouseRepository.cs",
+              "RelativeToolTip": "Repositories\\Master\\WarehouseRepository.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwGsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T06:28:12.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "WarehouseController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\Master\\WarehouseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Master\\WarehouseController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\Master\\WarehouseController.cs",
+              "RelativeToolTip": "Controllers\\Master\\WarehouseController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAiwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T06:31:25.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "OrderCancellationService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderCancellationService.cs",
+              "RelativeDocumentMoniker": "Services\\Orders\\OrderCancellationService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderCancellationService.cs",
+              "RelativeToolTip": "Services\\Orders\\OrderCancellationService.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAiwJ0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T10:11:06.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OrderCompletionService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderCompletionService.cs",
+              "RelativeDocumentMoniker": "Services\\Orders\\OrderCompletionService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderCompletionService.cs",
+              "RelativeToolTip": "Services\\Orders\\OrderCompletionService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAiwDcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T10:55:25.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "OrderDispatchService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderDispatchService.cs",
+              "RelativeDocumentMoniker": "Services\\Orders\\OrderDispatchService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderDispatchService.cs",
+              "RelativeToolTip": "Services\\Orders\\OrderDispatchService.cs",
+              "ViewState": "AgIAAM4AAAAAAAAAAAAkwOgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T07:44:18.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "OrderProcessingService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderProcessingService.cs",
+              "RelativeDocumentMoniker": "Services\\Orders\\OrderProcessingService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderProcessingService.cs",
+              "RelativeToolTip": "Services\\Orders\\OrderProcessingService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAiwCAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T10:30:59.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "OrderReservationService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderReservationService.cs",
+              "RelativeDocumentMoniker": "Services\\Orders\\OrderReservationService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderReservationService.cs",
+              "RelativeToolTip": "Services\\Orders\\OrderReservationService.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAiwLgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-10T08:23:11.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Orders\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderService.cs",
+              "RelativeToolTip": "Interfaces\\Orders\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T12:27:05.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderService.cs",
+              "RelativeDocumentMoniker": "Services\\Orders\\OrderService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderService.cs",
+              "RelativeToolTip": "Services\\Orders\\OrderService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAUwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T12:29:12.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ReturnRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Returns\\ReturnRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Returns\\ReturnRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Returns\\ReturnRepository.cs",
+              "RelativeToolTip": "Repositories\\Returns\\ReturnRepository.cs",
+              "ViewState": "AgIAABICAAAAAAAAAAAiwBoCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T13:02:04.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "PackagingChannelReservationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Packaging\\PackagingChannelReservationRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Packaging\\PackagingChannelReservationRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Packaging\\PackagingChannelReservationRepository.cs",
+              "RelativeToolTip": "Repositories\\Packaging\\PackagingChannelReservationRepository.cs",
+              "ViewState": "AgIAAC0BAAAAAAAAAAAiwEcBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-07T05:57:57.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IStockMovementRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IStockMovementRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Inventories\\IStockMovementRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IStockMovementRepository.cs",
+              "RelativeToolTip": "Interfaces\\Inventories\\IStockMovementRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T10:49:56.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "StockMovementRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Inventory\\StockMovementRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Inventory\\StockMovementRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Inventory\\StockMovementRepository.cs",
+              "RelativeToolTip": "Repositories\\Inventory\\StockMovementRepository.cs",
+              "ViewState": "AgIAAAEBAAAAAAAAAAAiwBsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T10:52:34.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IUserContextService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Auth\\IUserContextService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Auth\\IUserContextService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Auth\\IUserContextService.cs",
+              "RelativeToolTip": "Interfaces\\Auth\\IUserContextService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-07T07:16:10.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "UserContextService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\UserContextService.cs",
+              "RelativeDocumentMoniker": "Services\\UserContextService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\UserContextService.cs",
+              "RelativeToolTip": "Services\\UserContextService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-07T07:29:36.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\Orders\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Orders\\OrderController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\Orders\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\Orders\\OrderController.cs",
+              "ViewState": "AgIAAFMBAAAAAAAAAAAqwG0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T12:31:27.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "IOrderCancellationService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderCancellationService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Orders\\IOrderCancellationService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderCancellationService.cs",
+              "RelativeToolTip": "Interfaces\\Orders\\IOrderCancellationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T10:09:18.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IOrderCompletionService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderCompletionService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Orders\\IOrderCompletionService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderCompletionService.cs",
+              "RelativeToolTip": "Interfaces\\Orders\\IOrderCompletionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T10:54:11.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IOrderProcessingService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderProcessingService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Orders\\IOrderProcessingService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderProcessingService.cs",
+              "RelativeToolTip": "Interfaces\\Orders\\IOrderProcessingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T10:29:45.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "OrderItemReservationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Orders\\OrderItemReservationRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Orders\\OrderItemReservationRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Orders\\OrderItemReservationRepository.cs",
+              "RelativeToolTip": "Repositories\\Orders\\OrderItemReservationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-10T10:52:05.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "IOrderDispatchService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderDispatchService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Orders\\IOrderDispatchService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderDispatchService.cs",
+              "RelativeToolTip": "Interfaces\\Orders\\IOrderDispatchService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T07:39:33.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IOrderItemReservationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderItemReservationRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Orders\\IOrderItemReservationRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderItemReservationRepository.cs",
+              "RelativeToolTip": "Interfaces\\Orders\\IOrderItemReservationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-10T10:48:29.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "OrderItemReservationService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderItemReservationService.cs",
+              "RelativeDocumentMoniker": "Services\\Orders\\OrderItemReservationService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Orders\\OrderItemReservationService.cs",
+              "RelativeToolTip": "Services\\Orders\\OrderItemReservationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-10T10:56:18.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "OrderItemReservationController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\Orders\\OrderItemReservationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Orders\\OrderItemReservationController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\Orders\\OrderItemReservationController.cs",
+              "RelativeToolTip": "Controllers\\Orders\\OrderItemReservationController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-10T11:06:26.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "OrderItemReservationDto.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Orders\\OrderItemReservationDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Orders\\OrderItemReservationDto.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Orders\\OrderItemReservationDto.cs",
+              "RelativeToolTip": "DTOs\\Orders\\OrderItemReservationDto.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-10T10:46:23.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IOrderItemReservationService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderItemReservationService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Orders\\IOrderItemReservationService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderItemReservationService.cs",
+              "RelativeToolTip": "Interfaces\\Orders\\IOrderItemReservationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-10T10:54:22.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 136,
+              "Title": "20260910080354_AddOrderItemReservations.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260910080354_AddOrderItemReservations.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260910080354_AddOrderItemReservations.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260910080354_AddOrderItemReservations.cs",
+              "RelativeToolTip": "Migrations\\20260910080354_AddOrderItemReservations.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAcwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-10T08:03:54.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "OrderItemReservation.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Orders\\OrderItemReservation.cs",
+              "RelativeDocumentMoniker": "Models\\Orders\\OrderItemReservation.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Orders\\OrderItemReservation.cs",
+              "RelativeToolTip": "Models\\Orders\\OrderItemReservation.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAIwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-10T07:57:03.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Orders\\OrderDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Orders\\OrderDto.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Orders\\OrderDto.cs",
+              "RelativeToolTip": "DTOs\\Orders\\OrderDto.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA4wC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T11:19:10.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Orders\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Orders\\IOrderRepository.cs",
+              "RelativeToolTip": "Interfaces\\Orders\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T11:22:43.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Orders\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Orders\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Orders\\OrderRepository.cs",
+              "RelativeToolTip": "Repositories\\Orders\\OrderRepository.cs",
+              "ViewState": "AgIAAB8CAAAAAAAAAAAmwFACAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T11:42:52.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "OrderItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Orders\\OrderItemDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Orders\\OrderItemDto.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Orders\\OrderItemDto.cs",
+              "RelativeToolTip": "DTOs\\Orders\\OrderItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T11:17:39.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "20260909111258_AddOrders.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260909111258_AddOrders.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260909111258_AddOrders.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260909111258_AddOrders.cs",
+              "RelativeToolTip": "Migrations\\20260909111258_AddOrders.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAcwG4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T11:12:58.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Orders\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Models\\Orders\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Orders\\OrderItem.cs",
+              "RelativeToolTip": "Models\\Orders\\OrderItem.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T10:51:20.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Orders\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Orders\\Order.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Orders\\Order.cs",
+              "RelativeToolTip": "Models\\Orders\\Order.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAowEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T10:45:50.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "IPackagingChannelReservationService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Packaging\\IPackagingChannelReservationService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Packaging\\IPackagingChannelReservationService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Packaging\\IPackagingChannelReservationService.cs",
+              "RelativeToolTip": "Interfaces\\Packaging\\IPackagingChannelReservationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-07T06:02:22.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "PackagingChannelReservationController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\Packaging\\PackagingChannelReservationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Packaging\\PackagingChannelReservationController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\Packaging\\PackagingChannelReservationController.cs",
+              "RelativeToolTip": "Controllers\\Packaging\\PackagingChannelReservationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-07T06:06:40.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "IPackagingChannelReservationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Packaging\\IPackagingChannelReservationRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Packaging\\IPackagingChannelReservationRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Packaging\\IPackagingChannelReservationRepository.cs",
+              "RelativeToolTip": "Interfaces\\Packaging\\IPackagingChannelReservationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-07T05:55:14.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "PackagingChannelReservationDto.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Packaging\\PackagingChannelReservationDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Packaging\\PackagingChannelReservationDto.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Packaging\\PackagingChannelReservationDto.cs",
+              "RelativeToolTip": "DTOs\\Packaging\\PackagingChannelReservationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-09T06:57:27.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "PackagingChannelReservation.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Inventory\\PackagingChannelReservation.cs",
+              "RelativeDocumentMoniker": "Models\\Inventory\\PackagingChannelReservation.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Inventory\\PackagingChannelReservation.cs",
+              "RelativeToolTip": "Models\\Inventory\\PackagingChannelReservation.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-07T05:36:04.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ReturnDto.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Returns\\ReturnDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Returns\\ReturnDto.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Returns\\ReturnDto.cs",
+              "RelativeToolTip": "DTOs\\Returns\\ReturnDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA4wBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T12:59:18.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "IReturnRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Returns\\IReturnRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Returns\\IReturnRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Returns\\IReturnRepository.cs",
+              "RelativeToolTip": "Interfaces\\Returns\\IReturnRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T13:01:03.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "IReturnService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Returns\\IReturnService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Returns\\IReturnService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Returns\\IReturnService.cs",
+              "RelativeToolTip": "Interfaces\\Returns\\IReturnService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T13:07:44.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "ReturnService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Returns\\ReturnService.cs",
+              "RelativeDocumentMoniker": "Services\\Returns\\ReturnService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Returns\\ReturnService.cs",
+              "RelativeToolTip": "Services\\Returns\\ReturnService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T13:09:43.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ReturnController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\ReturnController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReturnController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\ReturnController.cs",
+              "RelativeToolTip": "Controllers\\ReturnController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAmwH8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T13:15:21.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Return.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Returns\\Return.cs",
+              "RelativeDocumentMoniker": "Models\\Returns\\Return.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Returns\\Return.cs",
+              "RelativeToolTip": "Models\\Returns\\Return.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAIwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T12:21:25.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "20260908123219_AddReturn.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260908123219_AddReturn.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260908123219_AddReturn.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260908123219_AddReturn.cs",
+              "RelativeToolTip": "Migrations\\20260908123219_AddReturn.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAcwE4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T12:32:19.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "ReturnReasonService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Returns\\ReturnReasonService.cs",
+              "RelativeDocumentMoniker": "Services\\Returns\\ReturnReasonService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Returns\\ReturnReasonService.cs",
+              "RelativeToolTip": "Services\\Returns\\ReturnReasonService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T11:48:54.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "IReturnReasonService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Returns\\IReturnReasonService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Returns\\IReturnReasonService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Returns\\IReturnReasonService.cs",
+              "RelativeToolTip": "Interfaces\\Returns\\IReturnReasonService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T11:46:27.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "ReturnReasonRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Returns\\ReturnReasonRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Returns\\ReturnReasonRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Returns\\ReturnReasonRepository.cs",
+              "RelativeToolTip": "Repositories\\Returns\\ReturnReasonRepository.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAmwFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T11:44:30.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "ReturnReasonController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\ReturnReasonController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ReturnReasonController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\ReturnReasonController.cs",
+              "RelativeToolTip": "Controllers\\ReturnReasonController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAiwF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T11:52:56.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "IReturnReasonRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Returns\\IReturnReasonRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Returns\\IReturnReasonRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Returns\\IReturnReasonRepository.cs",
+              "RelativeToolTip": "Interfaces\\Returns\\IReturnReasonRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T11:41:41.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "20260908110517_AddReturnReason.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260908110517_AddReturnReason.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260908110517_AddReturnReason.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260908110517_AddReturnReason.cs",
+              "RelativeToolTip": "Migrations\\20260908110517_AddReturnReason.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwDgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T11:05:18.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "ReturnReason.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Returns\\ReturnReason.cs",
+              "RelativeDocumentMoniker": "Models\\Returns\\ReturnReason.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Returns\\ReturnReason.cs",
+              "RelativeToolTip": "Models\\Returns\\ReturnReason.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T10:45:51.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Controllers\\DashboardController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T11:28:55.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "DashboardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Dashboard\\DashboardRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Dashboard\\DashboardRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Repositories\\Dashboard\\DashboardRepository.cs",
+              "RelativeToolTip": "Repositories\\Dashboard\\DashboardRepository.cs",
+              "ViewState": "AgIAADYBAAAAAAAAAAAwwFYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T05:08:01.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "LowStockDto.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Dashboard\\LowStockDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Dashboard\\LowStockDto.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Dashboard\\LowStockDto.cs",
+              "RelativeToolTip": "DTOs\\Dashboard\\LowStockDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T07:58:40.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "InventoryGridDto.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Dashboard\\InventoryGridDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Dashboard\\InventoryGridDto.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Dashboard\\InventoryGridDto.cs",
+              "RelativeToolTip": "DTOs\\Dashboard\\InventoryGridDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA4wBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T11:43:03.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "StockMovementController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\StockMovementController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StockMovementController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\StockMovementController.cs",
+              "RelativeToolTip": "Controllers\\StockMovementController.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAcwIQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T11:02:46.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "StockMovementService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Inventory\\StockMovementService.cs",
+              "RelativeDocumentMoniker": "Services\\Inventory\\StockMovementService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Inventory\\StockMovementService.cs",
+              "RelativeToolTip": "Services\\Inventory\\StockMovementService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADwvyoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T10:57:47.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "IPackagingInventoryService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IPackagingInventoryService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Inventories\\IPackagingInventoryService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IPackagingInventoryService.cs",
+              "RelativeToolTip": "Interfaces\\Inventories\\IPackagingInventoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T10:36:11.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "PackagingInventoryService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Inventory\\PackagingInventoryService.cs",
+              "RelativeDocumentMoniker": "Services\\Inventory\\PackagingInventoryService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Inventory\\PackagingInventoryService.cs",
+              "RelativeToolTip": "Services\\Inventory\\PackagingInventoryService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvx4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T10:38:07.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "IInventoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IInventoryRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Inventories\\IInventoryRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IInventoryRepository.cs",
+              "RelativeToolTip": "Interfaces\\Inventories\\IInventoryRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T09:52:29.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "InventoryService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Inventory\\InventoryService.cs",
+              "RelativeDocumentMoniker": "Services\\Inventory\\InventoryService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Inventory\\InventoryService.cs",
+              "RelativeToolTip": "Services\\Inventory\\InventoryService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvywAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T10:15:31.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "StockOutDto.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Inventory\\StockOutDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Inventory\\StockOutDto.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Inventory\\StockOutDto.cs",
+              "RelativeToolTip": "DTOs\\Inventory\\StockOutDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T06:59:54.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "StockInDto.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Inventory\\StockInDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\Inventory\\StockInDto.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Inventory\\StockInDto.cs",
+              "RelativeToolTip": "DTOs\\Inventory\\StockInDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-07T12:49:26.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "IInventoryService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IInventoryService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Inventories\\IInventoryService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IInventoryService.cs",
+              "RelativeToolTip": "Interfaces\\Inventories\\IInventoryService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwA0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T10:13:55.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "Warehouse.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Master\\Warehouse.cs",
+              "RelativeDocumentMoniker": "Models\\Master\\Warehouse.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Master\\Warehouse.cs",
+              "RelativeToolTip": "Models\\Master\\Warehouse.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAIwC0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-03T07:09:25.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "PackagingInventory.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Inventory\\PackagingInventory.cs",
+              "RelativeDocumentMoniker": "Models\\Inventory\\PackagingInventory.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Inventory\\PackagingInventory.cs",
+              "RelativeToolTip": "Models\\Inventory\\PackagingInventory.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAiwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T06:36:00.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "Channel.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Master\\Channel.cs",
+              "RelativeDocumentMoniker": "Models\\Master\\Channel.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Master\\Channel.cs",
+              "RelativeToolTip": "Models\\Master\\Channel.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAUwC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-03T07:38:54.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "20260907064047_UpdatePackagingInventoryStructure.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260907064047_UpdatePackagingInventoryStructure.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260907064047_UpdatePackagingInventoryStructure.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260907064047_UpdatePackagingInventoryStructure.cs",
+              "RelativeToolTip": "Migrations\\20260907064047_UpdatePackagingInventoryStructure.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAcwGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-07T06:41:40.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "20260907054131_AddPackagingChannelReservations.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260907054131_AddPackagingChannelReservations.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260907054131_AddPackagingChannelReservations.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260907054131_AddPackagingChannelReservations.cs",
+              "RelativeToolTip": "Migrations\\20260907054131_AddPackagingChannelReservations.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAcwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-07T05:43:38.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "20260904124255_UpdateInventoryAndPackagingWarehouseUniqueConstraint.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260904124255_UpdateInventoryAndPackagingWarehouseUniqueConstraint.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260904124255_UpdateInventoryAndPackagingWarehouseUniqueConstraint.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260904124255_UpdateInventoryAndPackagingWarehouseUniqueConstraint.cs",
+              "RelativeToolTip": "Migrations\\20260904124255_UpdateInventoryAndPackagingWarehouseUniqueConstraint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T12:44:51.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "20260903094846_AddWarehouseAndChannelSupport.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260903094846_AddWarehouseAndChannelSupport.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260903094846_AddWarehouseAndChannelSupport.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Migrations\\20260903094846_AddWarehouseAndChannelSupport.cs",
+              "RelativeToolTip": "Migrations\\20260903094846_AddWarehouseAndChannelSupport.cs",
+              "ViewState": "AgIAACgBAAAAAAAAAAAmwDcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-03T09:51:28.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Auth\\JwtService.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\JwtService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Auth\\JwtService.cs",
+              "RelativeToolTip": "DTOs\\Auth\\JwtService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA4wCEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:48:16.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Users\\UserService.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\UserService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Users\\UserService.cs",
+              "RelativeToolTip": "Services\\Users\\UserService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAowAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T11:56:00.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Users\\User.cs",
+              "RelativeDocumentMoniker": "Models\\Users\\User.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Users\\User.cs",
+              "RelativeToolTip": "Models\\Users\\User.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T06:59:12.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "IChannelRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Master\\IChannelRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Master\\IChannelRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Master\\IChannelRepository.cs",
+              "RelativeToolTip": "Interfaces\\Master\\IChannelRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T06:24:27.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "WarehouseService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Master\\WarehouseService.cs",
+              "RelativeDocumentMoniker": "Services\\Master\\WarehouseService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Master\\WarehouseService.cs",
+              "RelativeToolTip": "Services\\Master\\WarehouseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T06:29:22.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "ChannelService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Master\\ChannelService.cs",
+              "RelativeDocumentMoniker": "Services\\Master\\ChannelService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Master\\ChannelService.cs",
+              "RelativeToolTip": "Services\\Master\\ChannelService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T06:30:24.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 116,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Master\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Master\\Product.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Master\\Product.cs",
+              "RelativeToolTip": "Models\\Master\\Product.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwBUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T12:58:02.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 120,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Auth\\IJwtService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Auth\\IJwtService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Auth\\IJwtService.cs",
+              "RelativeToolTip": "Interfaces\\Auth\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:49:59.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 115,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\Auth\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Auth\\AuthController.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Controllers\\Auth\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\Auth\\AuthController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T06:37:19.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 118,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Users\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Users\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Users\\IUserRepository.cs",
+              "RelativeToolTip": "Interfaces\\Users\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T11:28:54.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 119,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Users\\IUserService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Users\\IUserService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Users\\IUserService.cs",
+              "RelativeToolTip": "Interfaces\\Users\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T11:29:20.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 121,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Auth\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Auth\\LoginResponse.cs",
+              "RelativeToolTip": "DTOs\\Auth\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:43:08.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 117,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Users\\Role.cs",
+              "RelativeDocumentMoniker": "Models\\Users\\Role.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Users\\Role.cs",
+              "RelativeToolTip": "Models\\Users\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T06:53:04.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 122,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "DTOs\\Auth\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\DTOs\\Auth\\LoginRequest.cs",
+              "RelativeToolTip": "DTOs\\Auth\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:34:42.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 123,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Configurations\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "Configurations\\JwtSettings.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Configurations\\JwtSettings.cs",
+              "RelativeToolTip": "Configurations\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-24T05:08:35.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 124,
+              "Title": "InventoryDispatch.API.csproj",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\InventoryDispatch.API.csproj",
+              "RelativeDocumentMoniker": "InventoryDispatch.API.csproj",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\InventoryDispatch.API.csproj",
+              "RelativeToolTip": "InventoryDispatch.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-15T07:59:46.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 125,
+              "Title": "InventoryDispatch.API.csproj.nuget.g.props",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\obj\\InventoryDispatch.API.csproj.nuget.g.props",
+              "RelativeDocumentMoniker": "obj\\InventoryDispatch.API.csproj.nuget.g.props",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\obj\\InventoryDispatch.API.csproj.nuget.g.props [Read Only]",
+              "RelativeToolTip": "obj\\InventoryDispatch.API.csproj.nuget.g.props [Read Only]",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAAKAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-07-14T12:48:42.272Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 128,
+              "Title": "IRoleService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Users\\IRoleService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Users\\IRoleService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Users\\IRoleService.cs",
+              "RelativeToolTip": "Interfaces\\Users\\IRoleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T10:49:21.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 126,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Users\\RoleService.cs",
+              "RelativeDocumentMoniker": "Services\\Users\\RoleService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Users\\RoleService.cs",
+              "RelativeToolTip": "Services\\Users\\RoleService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA2wCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T10:52:56.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 127,
+              "Title": "IRoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Users\\IRoleRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Users\\IRoleRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Users\\IRoleRepository.cs",
+              "RelativeToolTip": "Interfaces\\Users\\IRoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T10:49:08.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 129,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Master\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Master\\Category.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Models\\Master\\Category.cs",
+              "RelativeToolTip": "Models\\Master\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T12:51:21.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 132,
+              "Title": "IStockMovementService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IStockMovementService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Inventories\\IStockMovementService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IStockMovementService.cs",
+              "RelativeToolTip": "Interfaces\\Inventories\\IStockMovementService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA9wBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T10:55:40.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 133,
+              "Title": "IPackagingInventoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IPackagingInventoryRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Inventories\\IPackagingInventoryRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Inventories\\IPackagingInventoryRepository.cs",
+              "RelativeToolTip": "Interfaces\\Inventories\\IPackagingInventoryRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvxIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T10:27:50.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 134,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Products\\IProductService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Products\\IProductService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Products\\IProductService.cs",
+              "RelativeToolTip": "Interfaces\\Products\\IProductService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T10:36:08.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 130,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Products\\ProductService.cs",
+              "RelativeDocumentMoniker": "Services\\Products\\ProductService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Products\\ProductService.cs",
+              "RelativeToolTip": "Services\\Products\\ProductService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswB8AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T10:28:20.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 131,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Products\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\Products\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Interfaces\\Products\\IProductRepository.cs",
+              "RelativeToolTip": "Interfaces\\Products\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T08:22:06.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 135,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Master\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\Master\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\harsh\\source\\repos\\InventoryDispatch.API\\Services\\Master\\CategoryService.cs",
+              "RelativeToolTip": "Services\\Master\\CategoryService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIBQwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T07:48:45.478Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

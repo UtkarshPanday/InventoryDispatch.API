@@ -1,6 +1,1 @@
-﻿.vs/
-bin/
-obj/
-*.user
-*.suo
-appsettings.Development.json
+﻿# No project files are ignored.
